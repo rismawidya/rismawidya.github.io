@@ -1,5 +1,5 @@
-alert("selamat datang di website saya");
-
 function tampilkanPesan() {
-    alert("halo! terima kasih sudah mengunjungi website saya.");
+    alert("Halo! Terima kasih telah mengunjungi website pribadi saya.");
+
+    console.log("Tombol berhasil diklik!");
 }

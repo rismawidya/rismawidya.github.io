@@ -1,20 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: lightblue;
-    font-family: arial;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #172b4d;
+    color: white;
     text-align: center;
+    padding: 30px;
 }
 
-h1 {
-    color: darkblue;
+nav {
+    background-color: #243f67;
+    text-align: center;
+    padding: 15px;
 }
 
-p{
-    font-size: 18px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a9d6ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.foto-profil {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #243f67;
+    margin-bottom: 15px;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 30px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #172b4d;
+    margin-bottom: 15px;
 }
 
 button {
-    background-color: darkblue;
+    background-color: #243f67;
     color: white;
-    padding: 10px 20px;
     border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4169a1;
+}
+
+footer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        width: 92%;
+    }
 }

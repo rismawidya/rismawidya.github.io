@@ -8,64 +8,53 @@
 </head>
 <body>
 
-    <header>
+    <div class="container">
+
         <h1>Selamat Datang di Website Saya</h1>
-        <p>Halo! Nama saya Risma.</p>
-        <p>Saya sedang belajar pengembangan website.</p>
-    </header>
 
-    <main>
-        <section class="profil">
-            <h2>Tentang Saya</h2>
+        <p class="intro">
+            Halo! Nama saya Risma.<br>
+            Saya sedang belajar pengembangan website.
+        </p>
 
-            <img src="foto-risma.jpeg"
-                 alt="Foto profil Risma"
-                 class="foto-profil">
+        <h2>Hobi Saya</h2>
 
-            <p>
-                Perkenalkan, nama saya Risma.
-                Saya adalah mahasiswa Sistem Informasi
-                yang tertarik mempelajari teknologi
-                dan pengembangan website.
-            </p>
-        </section>
+        <div class="hobbies">
+            <div class="hobby">Memasak</div>
+            <div class="hobby">Mendesain</div>
+            <div class="hobby">Membaca</div>
+        </div>
 
-        <section>
-            <h2>Minat Saya</h2>
-            <ul>
-                <li>Pemrograman</li>
-                <li>Teknologi</li>
-                <li>Memasak</li>
-            </ul>
-        </section>
+        <h2>Website Favorit Saya</h2>
 
-        <section>
-            <h2>Website Favorit Saya</h2>
-            <a href="https://github.com" target="_blank">
-                Kunjungi GitHub
-            </a>
-        </section>
+        <a href="https://www.github.com" target="_blank">
+            Kunjungi GitHub
+        </a>
 
-        <section>
-            <h2>Hubungi Saya</h2>
+        <h2>Foto Saya</h2>
 
-            <form id="formKontak">
-                <input
-                    type="text"
-                    id="nama"
-                    placeholder="Masukkan nama Anda"
-                    required>
+        <img src="foto-risma.jpeg" alt="Foto Risma" class="profile">
 
-                <button type="submit">Kirim</button>
-            </form>
+        <h2>Hubungi Saya</h2>
 
-            <p id="pesan"></p>
-        </section>
-    </main>
+        <form id="contactForm">
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama Anda"
+                required
+            >
 
-    <footer>
-        <p>&copy; 2026 Risma. Hak Cipta Dilindungi.</p>
-    </footer>
+            <button type="submit">Kirim</button>
+        </form>
+
+        <p id="pesan"></p>
+
+        <footer>
+            © 2026 Risma.
+        </footer>
+
+    </div>
 
     <script src="script.js"></script>
 </body>
